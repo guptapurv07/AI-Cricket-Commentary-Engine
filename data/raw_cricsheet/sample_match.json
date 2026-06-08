@@ -1,0 +1,34 @@
+[
+  {
+    "over": "19.1",
+    "bowler": "Bumrah",
+    "batter": "Kohli",
+    "event": "1 run",
+    "pressure": "HIGH",
+    "score": "174/4"
+  },
+  {
+    "over": "19.2",
+    "bowler": "Bumrah",
+    "batter": "Dhoni",
+    "event": "Dot ball",
+    "pressure": "HIGH",
+    "score": "174/4"
+  },
+  {
+    "over": "19.3",
+    "bowler": "Bumrah",
+    "batter": "Dhoni",
+    "event": "6 runs",
+    "pressure": "HIGH",
+    "score": "180/4"
+  },
+  {
+    "over": "19.4",
+    "bowler": "Bumrah",
+    "batter": "Dhoni",
+    "event": "Wicket",
+    "pressure": "HIGH",
+    "score": "180/5"
+  }
+]

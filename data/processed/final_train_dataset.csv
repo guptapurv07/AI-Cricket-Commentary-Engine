@@ -1,0 +1,11 @@
+over_ball,batter,bowler,runs_scored,is_wicket,wicket_kind,current_score,wickets_down,is_death_over,pressure_index,llm_input_prompt,commentary_output
+0.1,RG Sharma,Mohammed Siraj,0,False,,0,0,False,LOW,Style: Harsha Bhogle | Over 0.1 | Mohammed Siraj to RG Sharma | Runs: 0 | Score: 0/0 | Pressure: LOW,"No run there, beautifully fields it."
+0.1,RG Sharma,Mohammed Siraj,0,False,,0,0,False,LOW,Style: Ravi Shastri | Over 0.1 | Mohammed Siraj to RG Sharma | Runs: 0 | Score: 0/0 | Pressure: LOW,Good solid defense there.
+0.2,RG Sharma,Mohammed Siraj,4,False,,4,0,False,LOW,Style: Harsha Bhogle | Over 0.2 | Mohammed Siraj to RG Sharma | Runs: 4 | Score: 4/0 | Pressure: LOW,"Oh, elegant! That raced away to the boundary!"
+0.2,RG Sharma,Mohammed Siraj,4,False,,4,0,False,LOW,Style: Ravi Shastri | Over 0.2 | Mohammed Siraj to RG Sharma | Runs: 4 | Score: 4/0 | Pressure: LOW,Crack! That went like a rocket!
+0.3,RG Sharma,Mohammed Siraj,0,True,caught,4,1,False,LOW,Style: Harsha Bhogle | Over 0.3 | Mohammed Siraj to RG Sharma | WICKET: caught | Score: 4/1 | Pressure: LOW,Shattered! Stumps are everywhere. Brilliant bowling.
+0.3,RG Sharma,Mohammed Siraj,0,True,caught,4,1,False,LOW,Style: Ravi Shastri | Over 0.3 | Mohammed Siraj to RG Sharma | WICKET: caught | Score: 4/1 | Pressure: LOW,"Gone! Big, big wicket here! Absolutely crucial!"
+0.1,V Kohli,JJ Bumrah,6,False,,6,0,False,LOW,Style: Harsha Bhogle | Over 0.1 | JJ Bumrah to V Kohli | Runs: 6 | Score: 6/0 | Pressure: LOW,"Smashed! That is high, wide, and handsome!"
+0.1,V Kohli,JJ Bumrah,6,False,,6,0,False,LOW,Style: Ravi Shastri | Over 0.1 | JJ Bumrah to V Kohli | Runs: 6 | Score: 6/0 | Pressure: LOW,In the air... and it's cleared the ropes! Maximum!
+0.2,V Kohli,JJ Bumrah,0,True,bowled,6,1,False,LOW,Style: Harsha Bhogle | Over 0.2 | JJ Bumrah to V Kohli | WICKET: bowled | Score: 6/1 | Pressure: LOW,"Oh, he's gone! An absolute beauty!"
+0.2,V Kohli,JJ Bumrah,0,True,bowled,6,1,False,LOW,Style: Ravi Shastri | Over 0.2 | JJ Bumrah to V Kohli | WICKET: bowled | Score: 6/1 | Pressure: LOW,Edged and taken! He's got him!

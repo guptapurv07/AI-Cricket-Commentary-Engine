@@ -1,0 +1,10 @@
+pandas
+fastapi
+uvicorn
+transformers
+torch
+datasets
+requests
+sse-starlette
+accelerate
+python-multipart

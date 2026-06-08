@@ -1,0 +1,7 @@
+# Python environments
+venv/
+__pycache__/
+.env
+
+# AI Model Weights (CRITICAL to ignore)
+saved_model/

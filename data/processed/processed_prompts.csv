@@ -1,0 +1,6 @@
+over_ball,batter,bowler,runs_scored,is_wicket,wicket_kind,current_score,wickets_down,is_death_over,pressure_index,llm_input_prompt
+0.1,RG Sharma,Mohammed Siraj,0,False,None,0,0,False,LOW,Over 0.1 | Mohammed Siraj to RG Sharma | Runs: 0 | Score: 0/0 | Pressure: LOW
+0.2,RG Sharma,Mohammed Siraj,4,False,None,4,0,False,LOW,Over 0.2 | Mohammed Siraj to RG Sharma | Runs: 4 | Score: 4/0 | Pressure: LOW
+0.3,RG Sharma,Mohammed Siraj,0,True,caught,4,1,False,LOW,Over 0.3 | Mohammed Siraj to RG Sharma | WICKET: caught | Score: 4/1 | Pressure: LOW
+0.1,V Kohli,JJ Bumrah,6,False,None,6,0,False,LOW,Over 0.1 | JJ Bumrah to V Kohli | Runs: 6 | Score: 6/0 | Pressure: LOW
+0.2,V Kohli,JJ Bumrah,0,True,bowled,6,1,False,LOW,Over 0.2 | JJ Bumrah to V Kohli | WICKET: bowled | Score: 6/1 | Pressure: LOW
